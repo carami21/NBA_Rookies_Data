@@ -1,0 +1,148 @@
+/* ============================================================
+   DAX MEASURES — NBA 2026 Draft Dashboard
+   Copy-paste these into Power BI Desktop after importing the CSV
+   ============================================================ */
+
+/* ---- BASIC AGGREGATES (for Overview cards) ---- */
+
+Total Picks = COUNTROWS('nba_2026_draft_class')
+
+Round 1 Picks = CALCULATE(COUNTROWS('nba_2026_draft_class'), 'nba_2026_draft_class'[round] = 1)
+
+Round 2 Picks = CALCULATE(COUNTROWS('nba_2026_draft_class'), 'nba_2026_draft_class'[round] = 2)
+
+Avg Age = AVERAGE('nba_2026_draft_class'[age])
+
+Avg PPG Draft Class =
+CALCULATE(
+    AVERAGEX(
+        FILTER('nba_2026_draft_class', 'nba_2026_draft_class'[ppg] <> BLANK()),
+        'nba_2026_draft_class'[ppg]
+    )
+)
+
+Avg RPG Draft Class =
+CALCULATE(
+    AVERAGEX(
+        FILTER('nba_2026_draft_class', 'nba_2026_draft_class'[rpg] <> BLANK()),
+        'nba_2026_draft_class'[rpg]
+    )
+)
+
+Avg APG Draft Class =
+CALCULATE(
+    AVERAGEX(
+        FILTER('nba_2026_draft_class', 'nba_2026_draft_class'[apg] <> BLANK()),
+        'nba_2026_draft_class'[apg]
+    )
+)
+
+Avg FG% Draft Class =
+CALCULATE(
+    AVERAGEX(
+        FILTER('nba_2026_draft_class', 'nba_2026_draft_class'[fg_pct] <> BLANK()),
+        'nba_2026_draft_class'[fg_pct]
+    )
+)
+
+Most Represented College =
+TOPN(1,
+    SUMMARIZE(
+        FILTER('nba_2026_draft_class', 'nba_2026_draft_class'[college_country] <> ""),
+        'nba_2026_draft_class'[college_country],
+        "Count", COUNT('nba_2026_draft_class'[college_country])
+    ),
+    [Count], DESC
+)
+
+Teams with Most Picks =
+TOPN(1,
+    SUMMARIZE(
+        'nba_2026_draft_class',
+        'nba_2026_draft_class'[team],
+        "PickCount", COUNT('nba_2026_draft_class'[team])
+    ),
+    [PickCount], DESC
+)
+
+
+/* ---- PAGE 2: ROOKIE PROFILE (slicer-driven measures) ---- */
+/* These automatically filter when the player name slicer is used */
+
+Selected Player PPG = AVERAGE('nba_2026_draft_class'[ppg])
+
+Selected Player RPG = AVERAGE('nba_2026_draft_class'[rpg])
+
+Selected Player APG = AVERAGE('nba_2026_draft_class'[apg])
+
+Selected Player FG% = AVERAGE('nba_2026_draft_class'[fg_pct])
+
+Selected Player Pick = MIN('nba_2026_draft_class'[pick_overall])
+
+/* PPG vs Draft Class Avg — use in a clustered bar for the "stat bar" */
+PPG vs Class Avg =
+VAR PlayerPPG = AVERAGE('nba_2026_draft_class'[ppg])
+VAR ClassAvg  = [Avg PPG Draft Class]
+RETURN
+    DIVIDE(PlayerPPG, ClassAvg, 0)
+
+RPG vs Class Avg =
+VAR PlayerRPG = AVERAGE('nba_2026_draft_class'[rpg])
+VAR ClassAvg  = [Avg RPG Draft Class]
+RETURN
+    DIVIDE(PlayerRPG, ClassAvg, 0)
+
+APG vs Class Avg =
+VAR PlayerAPG = AVERAGE('nba_2026_draft_class'[apg])
+VAR ClassAvg  = [Avg APG Draft Class]
+RETURN
+    DIVIDE(PlayerAPG, ClassAvg, 0)
+
+
+/* ---- FORMATTING HELPERS ---- */
+
+Height in Inches =
+VAR HeightStr = SELECTEDVALUE('nba_2026_draft_class'[height])
+VAR Parts = PATHITEM(SUBSTITUTE(HeightStr, "-", "|"), 1)
+VAR Feet = VALUE(LEFT(HeightStr, FIND("-", HeightStr) - 1))
+VAR Inches = VALUE(MID(HeightStr, FIND("-", HeightStr) + 1, 2))
+RETURN Feet * 12 + Inches
+
+/* ---- TITLE CARDS FOR PAGE HEADERS ---- */
+/* Use a text box with expression for dynamic titles */
+/* For the profile header, use a Card visual bound to this: */
+Player Header =
+"" & SELECTEDVALUE('nba_2026_draft_class'[player_name], "Select a Player")
+
+Team Header =
+"" & SELECTEDVALUE('nba_2026_draft_class'[team], "")
+
+/* ============================================================
+   POWER QUERY (M CODE) — Run in Power Query Editor
+   after importing CSV to convert numeric columns
+   ============================================================
+
+let
+    Source = Csv.Document(File.Contents("nba_2026_draft_class.csv"),
+        [Delimiter=",", Columns=14, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    #"Changed Types" = Table.TransformColumnTypes(#"Promoted Headers", {
+        {"pick_overall",      Int64.Type},
+        {"round",             Int64.Type},
+        {"team",              type text},
+        {"player_name",       type text},
+        {"position",          type text},
+        {"college_country",   type text},
+        {"height",            type text},
+        {"weight_lbs",        Int64.Type},
+        {"ppg",               type number},
+        {"rpg",               type number},
+        {"apg",               type number},
+        {"fg_pct",            type number},
+        {"predraft_rank_cbs", Int64.Type},
+        {"team_primary_hex",  type text}
+    }),
+    #"Replaced Null PPG" = Table.ReplaceValue(#"Changed Types", null, 0, Replacer.ReplaceValue, {"ppg","rpg","apg","fg_pct"})
+in
+    #"Replaced Null PPG"
+*/

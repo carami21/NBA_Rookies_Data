@@ -1,0 +1,81 @@
+{
+  "name": "NBA 2026 Draft Dark",
+  "dataColors": [
+    "#E3191E",
+    "#F9A31B",
+    "#FFFFFF",
+    "#1D428A",
+    "#C4CED4",
+    "#007AC1",
+    "#CE1141",
+    "#007A33"
+  ],
+  "background": "#0D0D0D",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#E3191E",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#111111" } } }],
+        "foreground": [{ "color": { "solid": { "color": "#FFFFFF" } } }]
+      }
+    },
+    "card": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#1A1A1A" } } }],
+        "labels": [{ "color": { "solid": { "color": "#FFFFFF" } }, "fontSize": 28 }],
+        "categoryLabels": [{ "color": { "solid": { "color": "#E3191E" } }, "fontSize": 11 }]
+      }
+    },
+    "barChart": {
+      "*": {
+        "dataColors": [{ "color": { "solid": { "color": "#E3191E" } } }],
+        "background": [{ "color": { "solid": { "color": "#1A1A1A" } } }],
+        "categoryAxis": [{
+          "gridlineColor": { "solid": { "color": "#2A2A2A" } },
+          "labelColor": { "solid": { "color": "#CCCCCC" } }
+        }],
+        "valueAxis": [{
+          "gridlineColor": { "solid": { "color": "#2A2A2A" } },
+          "labelColor": { "solid": { "color": "#CCCCCC" } }
+        }]
+      }
+    },
+    "scatterChart": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#1A1A1A" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#1A1A1A" } } }],
+        "data": [{
+          "fontColor": { "solid": { "color": "#FFFFFF" } },
+          "background": { "solid": { "color": "#1A1A1A" } }
+        }],
+        "header": [{
+          "fontColor": { "solid": { "color": "#E3191E" } },
+          "background": { "solid": { "color": "#1A1A1A" } }
+        }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#1A1A1A" } } }],
+        "values": [{ "fontColor": { "solid": { "color": "#FFFFFF" } } }],
+        "header": [{ "fontColor": { "solid": { "color": "#E3191E" } }, "backColor": { "solid": { "color": "#0D0D0D" } } }],
+        "grid": [{ "gridVertical": false, "rowPadding": 5 }]
+      }
+    }
+  },
+  "page": {
+    "background": { "color": "#0D0D0D", "transparency": 0 },
+    "outspace": { "color": "#000000", "transparency": 0 }
+  },
+  "textClasses": {
+    "callout": { "fontSize": 45, "fontFace": "Segoe UI", "color": "#FFFFFF" },
+    "title": { "fontSize": 16, "fontFace": "Segoe UI Semibold", "color": "#FFFFFF" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI", "color": "#E3191E" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#CCCCCC" }
+  }
+}

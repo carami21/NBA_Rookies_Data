@@ -1,0 +1,61 @@
+pick_overall,round,team,player_name,position,college_country,height,weight_lbs,ppg,rpg,apg,fg_pct,predraft_rank_cbs,team_primary_hex
+1,1,Washington Wizards,AJ Dybantsa,SF,BYU,6-9,217,25.5,6.8,3.7,51.0,1,#002B5C
+2,1,Utah Jazz,Darryn Peterson,PG,Kansas,6-5,200,20.2,4.2,1.6,43.8,2,#00471B
+3,1,Memphis Grizzlies,Cameron Boozer,PF,Duke,6-8,250,22.5,10.2,4.1,55.6,3,#5D76A9
+4,1,Chicago Bulls,Caleb Wilson,SF,North Carolina,6-9,210,19.8,9.4,2.7,57.8,4,#CE1141
+5,1,LA Clippers,Keaton Wagler,PG,Illinois,6-5,188,17.9,5.1,4.2,44.5,5,#1D428A
+6,1,Brooklyn Nets,Mikel Brown Jr.,PG,Louisville,6-4,190,18.2,3.3,4.7,41.0,8,#000000
+7,1,Sacramento Kings,Darius Acuff Jr.,PG,Arkansas,6-2,185,23.5,3.1,6.4,48.4,6,#5A2D81
+8,1,Atlanta Hawks,Kingston Flemings,PG,Houston,6-3,183,16.1,4.1,5.2,47.6,7,#C1D32F
+9,1,Dallas Mavericks,Morez Johnson Jr.,PF,Michigan,6-9,250,13.1,7.3,1.2,62.3,17,#00538C
+10,1,Milwaukee Bucks,Brayden Burries,SG,Arizona,6-4,215,16.1,4.9,2.4,49.1,9,#00471B
+11,1,Golden State Warriors,Yaxel Lendeborg,PF,Michigan,6-9,241,15.1,6.8,3.2,51.5,12,#1D428A
+12,1,Oklahoma City Thunder,Aday Mara,C,Michigan,7-3,260,12.1,6.8,2.4,66.8,11,#007AC1
+13,1,Miami Heat,Nate Ament,PF,Tennessee,6-10,211,16.7,6.3,2.3,39.9,10,#98002E
+14,1,Charlotte Hornets,Hannes Steinbach,PF,Washington,6-10,248,18.5,11.8,1.6,57.7,16,#1D1160
+15,1,Chicago Bulls,Dailyn Swain,SF,Texas,6-7,211,17.3,7.5,3.6,54.2,25,#CE1141
+16,1,Memphis Grizzlies,Bennett Stirtz,PG,Iowa,6-3,190,19.8,2.6,4.4,47.7,19,#5D76A9
+17,1,Oklahoma City Thunder,Ebuka Okorie,PG,Stanford,6-1,185,23.2,3.6,3.6,46.5,24,#007AC1
+18,1,Charlotte Hornets,Christian Anderson Jr.,PG,Texas Tech,6-1,180,18.5,3.6,7.4,47.2,21,#1D1160
+19,1,Toronto Raptors,Allen Graves,PF,Santa Clara,6-8,225,11.8,6.5,1.8,51.2,28,#CE1141
+20,1,San Antonio Spurs,Jayden Quaintance,PF,Kentucky,6-9,255,5.0,5.0,0.5,57.1,13,#C4CED4
+21,1,Memphis Grizzlies,Karim Lopez,SF,Mexico,6-8,222,,,,,15,#5D76A9
+22,1,Philadelphia 76ers,Labaron Philon Jr.,PG,Alabama,6-3,175,22.0,3.5,5.0,50.1,14,#006BB6
+23,1,Atlanta Hawks,Zuby Ejiofor,PF,St. John's,6-8,245,16.3,7.3,3.5,53.6,29,#C1D32F
+24,1,LA Lakers,Cameron Carr,SG,Baylor,6-5,184,18.9,5.8,2.6,49.4,20,#552583
+25,1,Dallas Mavericks,Sergio de Larrea,PG,Spain,6-5,178,,,,,38,#00538C
+26,1,San Antonio Spurs,Tarris Reed Jr.,C,UConn,6-10,265,14.7,9.0,2.3,60.7,27,#C4CED4
+27,1,Boston Celtics,Chris Cenac Jr.,PF,Houston,6-10,240,9.5,7.9,0.7,48.5,22,#007A33
+28,1,Brooklyn Nets,Joshua Jefferson,PF,Iowa State,6-8,246,16.4,7.4,4.8,47.1,30,#000000
+29,1,Sacramento Kings,Alex Karaban,PF,UConn,6-7,225,13.2,5.3,2.4,46.4,31,#5A2D81
+30,1,Phoenix Suns,Koa Peat,PF,Arizona,6-7,245,14.1,5.6,2.6,52.8,18,#1D1160
+31,2,Houston Rockets,Bruce Thornton,PG,Ohio State,6-0,223,19.9,5.1,3.9,55.4,43,#CE1141
+32,2,Memphis Grizzlies,Richie Saunders,SG,BYU,6-5,205,18.0,5.8,2.1,48.9,34,#5D76A9
+33,2,Brooklyn Nets,Isaiah Evans,SF,Duke,6-6,186,15.0,3.2,1.3,43.3,26,#000000
+34,2,Cleveland Cavaliers,Meleek Thomas,SG,Arkansas,6-3,190,15.6,3.8,2.5,43.3,32,#860038
+35,2,Denver Nuggets,Trevon Brazile,PF,Arkansas,6-10,230,13.1,7.3,1.5,52.6,37,#0E2240
+36,2,LA Clippers,Baba Miller,PF,Cincinnati,6-11,208,13.0,10.3,3.7,52.9,36,#1D428A
+37,2,Miami Heat,Ryan Conwell,SG,Louisville,6-2,215,18.8,4.8,2.7,40.8,35,#98002E
+38,2,Indiana Pacers,Braden Smith,PG,Purdue,5-11,167,14.3,3.5,8.8,44.0,33,#002D62
+39,2,Houston Rockets,Jack Kayil,PG,Germany,6-5,185,,,,,60,#CE1141
+40,2,Boston Celtics,Dillon Mitchell,PF,St. John's,6-7,202,8.3,7.0,3.0,55.9,46,#007A33
+41,2,Oklahoma City Thunder,Otega Oweh,SG,Kentucky,6-4,216,18.6,4.8,2.7,46.5,39,#007AC1
+42,2,San Antonio Spurs,Ja'Kobi Gillespie,PG,Tennessee,6-0,182,18.4,2.8,5.4,41.0,44,#C4CED4
+43,2,Brooklyn Nets,Tyler Bilodeau,PF,UCLA,6-7,228,17.6,5.6,1.1,51.8,42,#000000
+44,2,San Antonio Spurs,Maliq Brown,PF,Duke,6-8,217,4.9,5.2,1.6,62.9,48,#C4CED4
+45,2,Sacramento Kings,Emanuel Sharp,SG,Houston,6-3,205,15.5,3.0,1.7,41.3,41,#5A2D81
+46,2,Washington Wizards,Felix Okpara,C,Tennessee,6-10,237,8.0,6.3,0.5,59.7,50,#002B5C
+47,2,New York Knicks,Tyler Nickel,SF,Vanderbilt,6-6,217,13.5,3.3,1.2,44.5,47,#006BB6
+48,2,Dallas Mavericks,Tobi Lawal,PF,Virginia Tech,6-7,215,12.3,8.5,0.6,54.2,49,#00538C
+49,2,Denver Nuggets,Bryce Hopkins,SF,St. John's,6-6,219,13.6,6.2,1.9,46.9,52,#0E2240
+50,2,Toronto Raptors,Jaden Bradley,PG,Arizona,6-3,205,13.3,3.4,4.4,46.3,40,#CE1141
+51,2,Orlando Magic,Izaiyah Nelson,PF,South Florida,6-8,218,15.9,9.6,1.2,56.1,51,#0077C0
+52,2,Atlanta Hawks,Henri Veesaar,C,North Carolina,6-11,227,17.0,8.7,2.1,60.8,23,#C1D32F
+53,2,Detroit Pistons,Ugonna Onyenso,C,Virginia,6-11,237,6.5,4.9,0.6,56.8,45,#C8102E
+54,2,Golden State Warriors,Lajae Jones,SF,Florida State,6-7,220,12.7,5.7,1.1,42.7,56,#1D428A
+55,2,LA Clippers,Nick Martinelli,PF,Northwestern,6-7,225,23.0,6.2,2.0,51.0,55,#1D428A
+56,2,Dallas Mavericks,Vsevolod Ishchenko,SF,Russia,6-8,218,,,,,57,#00538C
+57,2,Atlanta Hawks,Narcisse Ngoy,C,France,7-1,,,,,,58,#C1D32F
+58,2,New Orleans Pelicans,Jaron Pierre Jr.,SG,SMU,6-5,210,17.6,4.9,2.1,46.2,53,#0C2340
+59,2,Minnesota Timberwolves,Trey Kaufman-Renn,PF,Purdue,6-8,241,14.2,8.3,2.5,57.8,54,#0C2340
+60,2,Milwaukee Bucks,Malique Lewis,SF,Australia,6-8,195,,,,,59,#00471B
